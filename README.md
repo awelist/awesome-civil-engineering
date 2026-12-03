@@ -90,6 +90,7 @@
 
 ## Educational Resources
 
+- **[Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/)** - Interactive browser-based railway bridge-building physics simulation illustrating truss tension, compression, load failures, and environmental hazards across 60 levels and a sandbox editor.
 - **[MIT OpenCourseWare: Civil Engineering](https://ocw.mit.edu/courses/civil-and-environmental-engineering/)** - Free civil engineering course materials from MIT.
 - **[Coursera: Structural Engineering](https://www.coursera.org/learn/structural-engineering)** - A beginner-friendly course on structural engineering.
 - **[NPTEL Civil Engineering Courses](https://nptel.ac.in/course.html)** - Free online courses on civil engineering topics.
