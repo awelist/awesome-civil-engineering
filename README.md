@@ -71,6 +71,7 @@
 - **[Procore](https://www.procore.com/)** - A cloud-based platform for construction project management.
 - **[Navisworks](https://www.autodesk.com/products/navisworks/overview)** - A tool for project review and coordination in construction.
 - **[BIM 360](https://www.autodesk.com/bim-360/)** - A platform for Building Information Modeling (BIM) and collaboration.
+- **[SpecBookLog](https://specbooklog.com/)** - A browser-local parser for turning text-based CSI MasterFormat specification PDFs into submittal logs with page read-back and addendum diff (free preview, $69 one-time licence).
 
 ## GIS and Remote Sensing
 
