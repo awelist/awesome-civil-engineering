@@ -87,6 +87,7 @@
 - **[HydroShare](https://www.hydroshare.org/)** - A platform for sharing water-related data and models.
 - **[NOAA National Water Model](https://water.noaa.gov/about/nwm)** - Datasets for water resource modeling and prediction.
 - **[OpenTopography](https://opentopography.org/)** - A platform for accessing high-resolution topographic data.
+- **[China GB/T Steel Section Database (3,664 rows)](https://engcalculator.work/materials/steel-database/)** - Searchable Chinese national-standard steel profile dataset covering 25 categories (H/I/channel/angle/C & Z purlins, seamless & welded tubes, hollow sections, bars, plates, rebars, rails and wire rope) with area, inertias, radii of gyration, section moduli, centroid offsets, unit weight and surface area, based on GB/T 11263-2024 and GB/T 706-2016; CSV export available on the project repository.
 
 ## Educational Resources
 
