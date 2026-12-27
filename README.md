@@ -87,6 +87,7 @@
 - **[HydroShare](https://www.hydroshare.org/)** - A platform for sharing water-related data and models.
 - **[NOAA National Water Model](https://water.noaa.gov/about/nwm)** - Datasets for water resource modeling and prediction.
 - **[OpenTopography](https://opentopography.org/)** - A platform for accessing high-resolution topographic data.
+- **[Strukt – French public works awards, 2025](https://struktpro.fr/chiffres-marches-travaux-publics/2025)** - Downloadable tables of French public works awards by trade, region and month, with bid counts where reported.
 
 ## Educational Resources
 
